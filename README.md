@@ -6,14 +6,14 @@
 
 ## 🚀 핵심역량
 
-$`\large\textbf{Data Analysis}`$　Python, pandas, ANOVA, Tukey’s HSD test<br>
-$`\large\textbf{Machine Learning}`$　Classification, regression, model evaluation<br>
-$`\large\textbf{Deep Learning}`$　LSTM-based time series forecasting with TensorFlow<br>
-$`\large\textbf{LLM}`$　Fine-tuning with LoRA and QLoRA<br>
-$`\large\textbf{STT}`$　Speech-to-text model fine-tuning<br>
-$`\large\textbf{Data Engineering}`$　API data collection, cleaning and integrating route and vessel position data, SQL, MySQL<br>
-$`\large\textbf{Mathematics and Statistics}`$　Linear algebra, calculus, probability, statistics<br>
-$`\large\textbf{Domain Knowledge}`$　Road and maritime freight, decision-making by shippers, forwarders, and carriers
+**Data Analysis**　Python, pandas, ANOVA, Tukey’s HSD test<br>
+**Machine Learning**　Classification, regression, model evaluation<br>
+**Deep Learning**　LSTM-based time series forecasting with TensorFlow<br>
+**LLM**　Fine-tuning with LoRA and QLoRA<br>
+**STT**　Speech-to-text model fine-tuning<br>
+**Data Engineering**　API data collection, cleaning and integrating route and vessel position data, SQL, MySQL<br>
+**Mathematics and Statistics**　Linear algebra, calculus, probability, statistics<br>
+**Domain Knowledge**　Road and maritime freight, decision-making by shippers, forwarders, and carriers
 
 ## 💼 경력별 프로젝트
 
