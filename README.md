@@ -27,7 +27,7 @@
 
 ### 한국무역협회 빅데이터분석과 플랫폼
 
-8개월 과정
+2024.12.27 ~ 2025.08.27 8개월
 
 #### 1️⃣ [Vehicle Carbon Emission Prediction](https://github.com/KyoJinKim-James/KyoJinKim-Portfolio/tree/main/01_Carbon_Emission_Analysis)
 * **내용:** 운송차량별 주행 데이터 기반 탄소 배출량 예측 모델링
