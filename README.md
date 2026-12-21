@@ -4,14 +4,16 @@
 
 [jamess0619@gmail.com](mailto:jamess0619@gmail.com) · [jamess0619007@gmail.com](mailto:jamess0619007@gmail.com)
 
-## 🚀 Core Competencies
+## 🚀 핵심역량
 
-**Data Analysis**　Python, pandas, ANOVA, Tukey’s HSD test<br>
-**Machine Learning & Deep Learning**　Classification, regression, model evaluation, LSTM forecasting (TensorFlow)<br>
-**Language & Speech AI**　Fine-tuning LLMs (LoRA, QLoRA) and speech-to-text (STT) models<br>
-**Data Engineering**　API data collection, cleaning and integrating route and vessel position data, SQL, MySQL<br>
-**Mathematics & Statistics**　Linear algebra, calculus, probability, statistics<br>
-**Domain Knowledge**　Road and maritime freight, decision-making by shippers, forwarders, and carriers
+$`\large\textbf{Data Analysis}`$　Python, pandas, ANOVA, Tukey’s HSD test<br>
+$`\large\textbf{Machine Learning}`$　Classification, regression, model evaluation<br>
+$`\large\textbf{Deep Learning}`$　LSTM-based time series forecasting with TensorFlow<br>
+$`\large\textbf{LLM}`$　Fine-tuning with LoRA and QLoRA<br>
+$`\large\textbf{STT}`$　Speech-to-text model fine-tuning<br>
+$`\large\textbf{Data Engineering}`$　API data collection, cleaning and integrating route and vessel position data, SQL, MySQL<br>
+$`\large\textbf{Mathematics and Statistics}`$　Linear algebra, calculus, probability, statistics<br>
+$`\large\textbf{Domain Knowledge}`$　Road and maritime freight, decision-making by shippers, forwarders, and carriers
 
 ## 💼 경력별 프로젝트
 
