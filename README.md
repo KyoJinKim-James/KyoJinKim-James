@@ -6,17 +6,12 @@
 
 ## 🚀 핵심 역량
 
-| 분야 | 세부 역량 |
-| --- | --- |
-| **Data Analysis** | Python · pandas · 분산분석(ANOVA) · Tukey 사후검정 |
-| **Machine Learning** | 분류와 회귀 모델링 · 예측 성능 평가 |
-| **Deep Learning** | TensorFlow · LSTM 기반 시계열 예측 |
-| **AI / LLM** | LLM 파인튜닝 · LoRA · QLoRA |
-| **Speech-to-Text (STT)** | 음성 인식 · STT 모델 파인튜닝 |
-| **Data Engineering** | API 데이터 수집 · 주행 경로 및 선박 위치 데이터 정제와 통합 |
-| **Database** | SQL · MySQL |
-| **Mathematics & Statistics** | 선형대수 · 미적분 · 확률과 통계 |
-| **Domain Knowledge** | 화주·포워더·선사의 의사결정 · 육상 운송과 해상 물류 |
+**데이터 분석**　Python, pandas, 분산분석(ANOVA), Tukey 사후검정<br>
+**머신러닝·딥러닝**　분류·회귀 모델링과 성능 평가, LSTM 기반 시계열 예측(TensorFlow)<br>
+**언어·음성 AI**　LLM 파인튜닝(LoRA, QLoRA), 음성 인식(STT) 모델 파인튜닝<br>
+**데이터 엔지니어링**　API로 데이터 수집, 주행 경로와 선박 위치 데이터 정제·통합, SQL, MySQL<br>
+**수학·통계**　선형대수, 미적분, 확률과 통계<br>
+**물류**　육상 운송과 해상 물류, 화주·포워더·선사의 의사결정
 
 ## 💼 경력별 프로젝트
 
