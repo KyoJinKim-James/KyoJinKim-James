@@ -20,7 +20,7 @@
 ### 현재 회사 <sub>(2026.07.01 ~ 재직중)</sub>
 
 <details>
-<summary><strong>GubiAI Pro MAP</strong> | 산업 도메인 특화 RAG 및 LLM 기반 정비 지원 시스템</summary>
+<summary><strong>GubiAI Pro MAP</strong> | 산업 도메인 특화 RAG 및 LLM 기반 정비 지원 시스템 <sub>(26.07.01 ~ 26.12.04)</sub></summary>
 
 지게차 정비·부품 매뉴얼 기반 AI 에이전트를 개발하고, 데이터 전처리부터 RAG 구축, LLM 미세조정, 서비스 운영까지 맡았습니다.
 
