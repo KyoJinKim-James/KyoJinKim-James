@@ -29,15 +29,15 @@
 
 2024.12.27 ~ 2025.08.27 8개월 과정
 
-#### 1️⃣ [Vehicle Carbon Emission Prediction](https://github.com/KyoJinKim-James/KyoJinKim-Portfolio/tree/main/01_Carbon_Emission_Analysis)
+#### 1️⃣ [Vehicle Carbon Emission Prediction](https://github.com/KyoJinKim-James/KyoJinKim-Portfolio/tree/main/01_Carbon_Emission_Analysis) <sub>(팀 프로젝트)</sub>
 * **내용:** 운송차량별 주행 데이터 기반 탄소 배출량 예측 모델링
 * **핵심:** 물류 차량의 효율적인 운영 관리와 ESG 경영을 위한 배출량 시뮬레이션 구현
 
-#### 2️⃣ [Logistics Chain ABM Simulation](https://github.com/KyoJinKim-James/KyoJinKim-Portfolio/tree/main/02_Logistics_Chain_ABM_Simulation)
+#### 2️⃣ [Logistics Chain ABM Simulation](https://github.com/KyoJinKim-James/KyoJinKim-Portfolio/tree/main/02_Logistics_Chain_ABM_Simulation) <sub>(팀 프로젝트)</sub>
 * **내용:** 화주-포워더-선사 간 상호작용 모델링을 통한 공차율 감소 시뮬레이션
 * **핵심:** 물류 주체별 의사결정 로직 코딩 및 비즈니스 시나리오 최적화
 
-#### 3️⃣ [US AIS Port Arrival Prediction](https://github.com/KyoJinKim-James/KyoJinKim-Portfolio/tree/main/03_US_AIS_Port_Arrival_Prediction)
+#### 3️⃣ [US AIS Port Arrival Prediction](https://github.com/KyoJinKim-James/KyoJinKim-Portfolio/tree/main/03_US_AIS_Port_Arrival_Prediction) <sub>(개인 프로젝트)</sub>
 * **내용:** 미국 항만 입항 데이터를 기반으로 한 선박 정박 및 도착지 예측 모델
 * **핵심:** 머신러닝을 활용한 항만 물류 정체 해소 및 입항 스케줄링 효율화
 
