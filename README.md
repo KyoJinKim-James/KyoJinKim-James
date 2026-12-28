@@ -65,6 +65,10 @@
 
 </details>
 
+<details>
+<summary><strong>AI Meeting Agent</strong></summary>
+</details>
+
 ### 전 회사 <sub>(2025.09.01 ~ 2026.06.30)</sub>
 
 *프로젝트 추가 예정*
