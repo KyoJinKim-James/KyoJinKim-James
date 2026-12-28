@@ -17,7 +17,7 @@
 
 ## 💼 경력별 프로젝트
 
-### 현재 회사 <sub>(2026.07.01 ~ 재직중)</sub>
+### 현재 회사 = 거비메타 <sub>(2026.07.01 ~ 재직중)</sub>
 
 <details>
 <summary><strong>GubiAI Pro MAP</strong> | 지게차 정비 RAG, LLM 기반 정비 지원 시스템 <sub>(26.07.01 ~ 26.12.04)</sub></summary>
